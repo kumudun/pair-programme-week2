@@ -1,0 +1,15 @@
+function IdCard(props){
+    return(
+        <div>
+            <img src = {props.picture} alt = "IdCard"></img>
+            <ul>
+                <li>FirstName:{props.firstName}</li>
+                <li>LastName:{props.lastName}</li>
+                <li>Gender:{props.gender}</li>
+                <li>Height:{props.height}</li>
+                <li>Birth:{props.birth.toDateString()}</li>
+            </ul>
+        </div>
+    )
+}    
+export default IdCard;
